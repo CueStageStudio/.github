@@ -12,4 +12,4 @@ Free radio playout software for presenters and stations. Build a running order, 
 
 Community contributions and source-access details will be announced when the public release is ready.
 
-[Explore CueStage Studio](https://cuestage.uk)
+[Explore CueStage Studio](https://cuestage.uk) · [Follow CueStage on X](https://x.com/cuestagestudio)
